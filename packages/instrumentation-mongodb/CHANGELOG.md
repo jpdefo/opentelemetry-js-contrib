@@ -1,6 +1,13 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [0.79.2](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-mongodb-v0.79.1...instrumentation-mongodb-v0.79.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* **instrumentation-mongodb:** resolve real collection name for comman… ([#3898](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/3898)) ([770c2d2](https://github.com/open-telemetry/opentelemetry-js-contrib/commit/770c2d2f3e8feaabd1c21a15dd6022128267f7ab))
+
 ## [0.79.1](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-mongodb-v0.79.0...instrumentation-mongodb-v0.79.1) (2026-12-03)
 
 

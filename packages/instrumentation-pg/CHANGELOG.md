@@ -1,6 +1,20 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [0.80.0](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-pg-v0.79.1...instrumentation-pg-v0.80.0) (2026-12-14)
+
+
+### Features
+
+* **instrumentation-pg:** support declarative configuration ([#3984](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/3984)) ([c099dc6](https://github.com/open-telemetry/opentelemetry-js-contrib/commit/c099dc615d556588959a8b2798ffb48b1c6df3a4))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * @opentelemetry/sql-common bumped from ^0.43.1 to ^0.43.2
+
 ## [0.79.1](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-pg-v0.79.0...instrumentation-pg-v0.79.1) (2026-12-03)
 
 

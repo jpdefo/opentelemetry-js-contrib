@@ -1,6 +1,13 @@
 <!-- markdownlint-disable MD007 MD034 -->
 # Changelog
 
+## [0.74.2](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-ioredis-v0.74.1...instrumentation-ioredis-v0.74.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* **instrumentation-ioredis:** contain query serializer failures ([#4010](https://github.com/open-telemetry/opentelemetry-js-contrib/issues/4010)) ([e991d7b](https://github.com/open-telemetry/opentelemetry-js-contrib/commit/e991d7b025a38e28c1d4963ea27f15e3dd66b2d3))
+
 ## [0.74.1](https://github.com/open-telemetry/opentelemetry-js-contrib/compare/instrumentation-ioredis-v0.74.0...instrumentation-ioredis-v0.74.1) (2026-12-03)
 
 
